@@ -1,0 +1,42 @@
+[
+  {
+    "_path": "/content/dam/articles/intro-to-rag",
+    "_model": "Article",
+    "title": "Introduction to RAG",
+    "slug": "intro-to-rag",
+    "body": "Retrieval-Augmented Generation (RAG) combines a retrieval system with a generative model. Instead of relying solely on what the LLM learned during training, RAG fetches relevant documents from a knowledge base at query time and uses them as context. This dramatically reduces hallucinations and keeps responses grounded in real data.",
+    "author": "Jane Smith",
+    "tags": ["AI", "RAG", "LLM"],
+    "publishedDate": "2026-03-15"
+  },
+  {
+    "_path": "/content/dam/articles/aem-headless-nextjs",
+    "_model": "Article",
+    "title": "AEM Headless with Next.js",
+    "slug": "aem-headless-nextjs",
+    "body": "AEM Content Fragments expose structured content via a GraphQL endpoint. In a headless setup, Next.js Server Components fetch directly from this endpoint using the native fetch API, replacing AEM's built-in rendering engine with a modern delivery layer. ISR keeps content fresh without full rebuilds.",
+    "author": "Ravi Kumar",
+    "tags": ["AEM", "Next.js", "Headless"],
+    "publishedDate": "2026-04-01"
+  },
+  {
+    "_path": "/content/dam/articles/server-components-explained",
+    "_model": "Article",
+    "title": "React Server Components Explained",
+    "slug": "server-components-explained",
+    "body": "React Server Components run exclusively on the server and ship zero JavaScript to the browser. This is the opposite of the AEM SPA Editor model, where all React code runs in the browser by default. RSC lets you co-locate data fetching with rendering without a client-side waterfall.",
+    "author": "Maria Lopez",
+    "tags": ["React", "RSC", "Next.js"],
+    "publishedDate": "2026-04-10"
+  },
+  {
+    "_path": "/content/dam/articles/vercel-ai-sdk-intro",
+    "_model": "Article",
+    "title": "Getting Started with Vercel AI SDK",
+    "slug": "vercel-ai-sdk-intro",
+    "body": "The Vercel AI SDK v6 provides a unified interface for 25+ AI providers behind a single API. Swapping between OpenAI, Claude, and Gemini requires changing just one line in your config. It handles streaming, tool calling, and structured output out of the box — perfect for building AI-powered Next.js apps.",
+    "author": "Jane Smith",
+    "tags": ["AI", "Vercel", "SDK"],
+    "publishedDate": "2026-04-12"
+  }
+]
